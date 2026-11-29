@@ -1,7 +1,7 @@
 {
   "name": "kinozal-kp",
   "description": "Добавляет кнопку рейтинга, на главной странице и на странице топа http://kinozal.tv/top.php к раздачам.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": {
     "name": "mastdiekin"
   },

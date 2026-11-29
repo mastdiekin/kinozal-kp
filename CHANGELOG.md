@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.2.0](https://github.com/mastdiekin/kinozal-kp/compare/v1.1.0...v1.2.0) (2026-11-29)
+
+### Features
+
+* добавлена обработка Cloudflare Challenge ([32d4eb0](https://github.com/mastdiekin/kinozal-kp/commit/32d4eb05f10842e91042b2667f720f75abafe71e))
+* добавлена поддержка тестирования в проект ([9f68b82](https://github.com/mastdiekin/kinozal-kp/commit/9f68b8207cb38b95020dedbc806d3eef5491e50a))
+* миграция с JavaScript на TypeScript ([2f463e2](https://github.com/mastdiekin/kinozal-kp/commit/2f463e21af97255ae9c57c88ef3cc7dcd22e4a04))
+
+### Bug Fixes
+
+* **selector:** обновлены селекторы для страницы ([6287afd](https://github.com/mastdiekin/kinozal-kp/commit/6287afdddf68bb7dd781ebf4fedc4ca3194c9ca7))
 ## 1.1.0 (2026-10-04)
 
 ### Features
