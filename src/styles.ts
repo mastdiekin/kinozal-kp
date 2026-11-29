@@ -141,7 +141,7 @@ export const styles = `
 
 export const SELECTOR = {
 	topPageBody: ".tp1_body",
-	topPageLinks: ".mn1_content > .bx1.stable a",
+	topPageLinks: ".collection-work > a",
 	ratingsList: ".men.w200",
 } as const;
 
